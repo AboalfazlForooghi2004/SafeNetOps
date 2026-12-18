@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the SafeNetOps research preprint when using this work."
+title: "SafeNetOps: Dynamic Dependency Closure for Freshness-Aware Runtime Verification in Agentic Network Operations"
+type: software
+authors:
+  - family-names: Foroughi
+    given-names: Abolfazl
+    orcid: "https://orcid.org/0009-0000-5642-9277"
+repository-code: "https://github.com/AboalfazlForooghi2004/SafeNetOps"
+preferred-citation:
+  type: unpublished
+  title: "SafeNetOps: Dynamic Dependency Closure for Freshness-Aware Runtime Verification in Agentic Network Operations"
+  authors:
+    - family-names: Foroughi
+      given-names: Abolfazl
+  year: 2026
